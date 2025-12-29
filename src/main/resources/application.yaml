@@ -1,3 +1,9 @@
+server:
+  port: 8081
+
 spring:
   application:
     name: selfstudyhub
+  ai:
+    gemini:
+      api-key: ''
