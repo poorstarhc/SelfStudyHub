@@ -7,9 +7,11 @@ import org.slf4j.LoggerFactory;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
+import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
 @RestController
+@RequestMapping("/api/toeic/rc")
 public class ToeicReadingQuestionApiController {
 
     private static final Logger log = LoggerFactory.getLogger(ToeicReadingQuestionApiController.class);
@@ -24,7 +26,7 @@ public class ToeicReadingQuestionApiController {
                 .build();
     }
 
-    @GetMapping("/generate-rc-question/{part}/{level}")
+    @GetMapping("/generate-question/{part}/{level}")
     public String generateRCQuestion(@PathVariable String part, @PathVariable String level) {
         // todo 프롬프트 클래스로 이동
         String systemPrompt = String.format(

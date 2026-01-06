@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org"
+      xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout">
+<head>
+    <th:block layout:fragment="css"></th:block>
+    <link th:href="@{/css/ext/bootstrap/bootstrap.min.css}" rel="stylesheet">
+    <link th:href="@{/css/ext/bootstrap/bootstrap-grid.min.css}" rel="stylesheet">
+</head>
+
+<body>
+
+    <div layout:fragment="content"></div>
+
+    <th:block layout:fragment="script"></th:block>
+    <script th:src="@{/js/ext/bootstrap/bootstrap.min.js}"></script>
+    <script th:src="@{/js/ext/bootstrap/bootstrap.bundle.min.js}"></script>
+</body>
+</html>
